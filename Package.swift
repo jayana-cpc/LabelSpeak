@@ -16,6 +16,8 @@ let package = Package(
         .iOSApplication(
             name: "My App",
             targets: ["AppModule"],
+            bundleIdentifier: "com.jayana.labelspeak",
+            teamIdentifier: "57JLSPWC4Y",
             displayVersion: "1.0",
             bundleVersion: "1",
             appIcon: .placeholder(icon: .tv),
